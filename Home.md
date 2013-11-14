@@ -1,8 +1,17 @@
 Welcome to the latproc wiki!
 
-We have successfully completed a project using these tools. There are still many issues with certain features of the language and the code needs a lot of refactoring as it has been built under various time and project pressures. 
+I am currently attempting several improvements to latproc and to the clockwork language. In particular:
 
-We still working on the documentation for the clockwork language that we are using in these tools. At present, the build instructions also need significant work although we have managed something of an update in that area.
+* bug fixes as I become aware of them
+* support for analogue input/output and encoders using the Beckhoff EtherCAT™ system
+* addition of lists to the clockwork language, this will provide for clauses like "off WHEN ALL outputs ARE off" and several other set and list operations.
+* reworking of the modbus interface to make it all much simpler and more compliant to the standard.
+* restructuring of the code to make some of the builtin types more modular and to make the main loop more flexible.
+* a compiler is incoming but still has a long way to go. I'll put it up here as soon as it starts to show promise.
+
+As a result of this, the system performance has dropped, in particular where predicates refer to timers on other machines.
+
+There is some documentation for the clockwork language and a introductory tutorial to help you get started. At present, the build instructions still need significant work. In order to make this much more use friendly we are now working on an IDE for the major platforms and reworking the rudimentary web interface that we've been putting up with for the last year.
 
 At this point, we have not migrated the issues database to github but intend to do so at some point.
 
