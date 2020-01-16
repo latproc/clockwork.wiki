@@ -1,18 +1,13 @@
-Welcome to the latproc wiki!
+# Welcome to the latproc wiki!
 
-I am currently attempting several improvements to latproc and to the clockwork language. In particular:
+This software provides a high level, finite statemachine-based language called Clockwork that can be used to describe process control systems. In addition there are a number of related tools that provide ways to integrate the control logic with hardware and software devices.
 
-* bug fixes as I become aware of them
-* support for analogue input/output and encoders using the Beckhoff EtherCAT™ system
-* addition of lists to the clockwork language, this will provide for clauses like "off WHEN ALL outputs ARE off" and several other set and list operations.
-* reworking of the modbus interface to make it all much simpler and more compliant to the standard.
-* restructuring of the code to make some of the builtin types more modular and to make the main loop more flexible.
-* a compiler is incoming but still has a long way to go. I'll put it up here as soon as it starts to show promise.
+## Getting Started
 
-As a result of this, the system performance has dropped, in particular where predicates refer to timers on other machines.
+The README provides basic instructions on getting the language interpreter up. Unfortunately, there are lot of branches with partly implemented work (a legacy of part time availability). The branch 'production' is the one most likely to work as there are several machines running that version. It is probably best to start by running the basic (non-EtherCAT) interpreter, 'cw' along with the interactive shell 'iosh'. Other options can be explored depending on specific applications.
 
-There is some documentation for the clockwork language and a introductory tutorial to help you get started. At present, the build instructions still need significant work. In order to make this much more use friendly we are now working on an IDE for the major platforms and reworking the rudimentary web interface that we've been putting up with for the last year.
+## Examples
 
-At this point, we have not migrated the issues database to github but intend to do so at some point.
+* 
 
 regards, Martin c/o the latproc project
